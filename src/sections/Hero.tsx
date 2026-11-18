@@ -55,7 +55,7 @@ export default function Hero() {
   
           <div className="flex justify-center lg:justify-end">
             <TapedPortraitFrame
-              imageSrc="/assets/cv.png"
+              imageSrc="/assets/avatar.jpg"
               alt={`Ảnh chân dung ${profileContactInfo.fullName}`}
               caption={profileContactInfo.fullName}
               note="Portal · hợp đồng · POS"
